@@ -17,8 +17,3 @@ Każde wyszukiwanie zostaje zapisane w Historii wyszukiwań, którą można pode
 
 Możliwe jest również wyświetlenie Kursu Walut **(API Exchanger**) oraz wyświetlenia pozycji na mapie (**Pozycjonowanie Google**)
 
-
-
-
-**Prototyp:**
-http://run.mockplus.com/j1PVORYWqpk2khbd/index.html
